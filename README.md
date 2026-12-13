@@ -3,6 +3,8 @@
 웹 서비스, AI 연동 앱, 브라우저 게임을 직접 기획하고 배포까지 만드는 개발자입니다.
 I design, build, and ship web services, AI-integrated apps, and browser games.
 
+🔗 **Portfolio:** https://unogim4.github.io/portfolio/
+
 ## 🛠 Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
